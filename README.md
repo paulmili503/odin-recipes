@@ -1,0 +1,1 @@
+my current project is to create a new repository where I will practice the html knowledge I have aquired. i will build a basic recipe website. i will probably practice implementing git
